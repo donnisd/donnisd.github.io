@@ -2026,7 +2026,7 @@ body{
     }
     .gvht{
         text-align: left;
-        left: -5px;
+        left: 10px;
         bottom: 135px;
     }
     .pam{
@@ -2036,7 +2036,7 @@ body{
 
     }
     .dow{
-        left: -3px;
+        left: 10px;
         top: 77px;
     }
     .orw{
@@ -2045,7 +2045,7 @@ body{
         font-weight: 700;
     }
     .wlltvw{
-        left: -5px;
+        left: 10px;
         width: 350px;
         height: 267px;
         bottom: 130px;
