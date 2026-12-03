@@ -1,0 +1,2192 @@
+body{
+    color: rgba(255, 255, 255);
+    display: flex;
+    overflow-x: hidden;
+}
+.lefthlne{
+    height: 1900px;
+    width: 248px;
+    background: #08184b;
+    position: relative; bottom: 8px;
+    right: 8px;
+}
+.logg{
+    position: relative; left: 20px;
+    top: 20px;
+}
+.logo{
+    height: 40px;
+    width: 40px;
+    border-radius: 12px;
+}
+.paysmmm{
+    color: rgba(255, 255, 255);
+    font-size: 23px;
+    font-weight: 700;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    position: relative; bottom: 40px;
+    right: 10px;
+}
+.mmnu{
+    font-size: 13px;
+    color: rgba(127, 141, 185, 1);
+    font-weight: 700;
+    text-align: left;
+    position: relative; left: 17px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.ovwlog,
+.pbslog,
+.wltlog,
+.tsslog,
+.bfslog{
+    position: relative; top: 10px;
+    left: 20px;
+}
+.ovvww,
+.pbbss,
+.wlltt,
+.tssss,
+.bffss{
+    font-size: 14px;
+    font-weight: 500;
+    position: relative; left: 50px;
+    bottom: 22px;
+}
+.acct{
+    font-size: 13px;
+    font-weight: 700;
+    color: rgba(127, 141, 185, 1);
+    position: relative; left: 17px;
+}
+.has,
+.lgt{
+    position: relative; left: 30px;
+    bottom: 10px;
+}
+.sts{
+    margin-top: 40px;
+    margin-left: -20px
+}
+.sttss,
+.haass,
+.lggtt{
+    position: relative; left: 30px; 
+    bottom: 39px;
+}
+.nfac{
+    background: #17213b;
+    height: 192px;
+    width: 204px;
+    border-radius: 18px;
+    position: relative; left: 12px;
+    top: 977px;
+}
+.nah{
+    font-size: 20px;
+    font-weight: 700;
+    text-align: center;
+    position: relative; top: 27px;
+    right: 15px;
+}
+.fsfp{
+    font-size: 14px;
+    font-weight: 400;
+    color: rgba(220, 229, 253, 1);
+    text-align: center;
+    position: relative; top: 37px;
+}
+.aaq{
+    position: relative; right: 11px;
+}
+.cst{
+    background: rgba(245, 154, 35, 1);
+    height: 41px;
+    width: 186px;
+    border-radius: 12px;
+    border: none; 
+    position: relative; top: 55px;
+    left: 10px;
+}
+.loggmob{
+    display: none;
+}
+.paysmmmmob{
+    display: none;
+}
+.dow{
+    position: relative; left: 67px;
+    top: 12px;
+}
+.dsbd{
+    color: #64718b;
+    font-size: 9px;
+    font-weight: 700;
+}
+.orw{
+    color: #15213c;
+    font-size: 21px;
+    font-weight: 400;
+    position: relative; bottom: 10px;
+}
+.sehbutt{
+    margin-left: auto;
+    position: relative; right: 317px;
+    bottom: 55px;
+    display: flex;
+    justify-content: end;
+}
+.sfa{
+    height: 44px;
+    width: 270px;
+    border: 1px solid #ddE4F2;
+    color: rgba(140, 152, 176, 1);
+    font-size: 12px;
+    text-align: center;
+    background: rgba(249, 250, 255, 1);
+    border-radius: 10px;
+    margin-left: auto;
+}
+.notf{
+    background: transparent;
+    border: none;
+    color: #64718b;
+    font-size: 23px;
+    cursor: pointer;
+    position: relative;
+    display: flex;
+    margin-left: auto;
+    position: relative; right: 252px;
+    bottom: 90px;
+}
+.bellnot{
+    position: absolute;
+    height: 7px;
+    width: 7px;
+    background: #f59a23;
+    border-radius: 50%;
+    top: 0;
+    right: 0;
+}
+.midd{
+    height: 30px;
+    width: 1px;
+    background: #ddE4F2;
+    margin-left: auto;
+    position: relative; right: 222px;
+    bottom: 120px;
+}
+.accsec{
+    height: 80px;
+    width: 199px;
+    margin-left: auto;
+    border: none;
+    position: relative; bottom: 162px;
+}
+.accname{
+    height: 40px;
+    width: 40px;
+    background: linear-gradient(
+        145deg,
+        rgba(242, 201, 174, 1),
+        rgba(147, 107, 91, 1)
+    );
+    border-radius: 20px;
+    position: relative; top: 10px;
+    left: 10px;
+}
+.acctext{
+    position: relative; top: 13px;
+    left: 7px;
+}
+.nmeemll{
+    position: relative; left: 60px;
+    bottom: 35px;
+}
+.vod{
+    font-size: 15px;
+    color: #15213c;
+}
+.vpnn{
+    font-size: 11px;
+    color: #64718b;
+    position: relative; bottom: 3px;
+}
+.keylog{
+    display: flex;
+    justify-content: end;
+    position: relative; left: 115px;
+    bottom: 33px;
+}
+.sepp{
+    position: relative; bottom: 155px;
+    width: 1100px;
+    height: 1px;
+    background: rgba(153, 168, 205, 0.4);;
+}
+.gvht{
+    position: relative; left: 20px;
+    bottom: 155px;
+}
+.gmv{
+    color: #15213c;
+    font-size: 25px;
+    font-weight: 400;
+}
+.hwhw{
+    font-size: 14px;
+    font-weight: 400;
+    color: #64718b;
+    position: relative; left: 5px;
+}
+.pam{
+    height: 42px;
+    width: 121px;
+    background: #2458f6;
+    border-radius: 10px;
+    border: none;
+    display: flex;
+    justify-self: end;
+    position: relative; bottom: 227px;
+    right: 33px;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255, 255, 255);
+    gap: 10px;
+}
+.pam span{
+    gap: 10px;
+}
+.wlltvw{
+    height: 278px;
+    width: 486px;
+    background: #08184b;
+    position: relative; bottom: 177px;
+    left: 25px;
+    border-radius: 25px;
+    overflow: hidden;
+}
+.wlltvw::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 50%;
+    height: 100%;
+
+    background: linear-gradient(
+        150deg,
+        rgba(36, 88, 246, 0),
+        rgba(36, 88, 246, 0.35)
+    );
+}
+.wlltvw::after{
+    display: none;
+    content: "";
+    position: absolute;
+    top: -115px;
+    right: 15px;
+    width: 215px;
+    height: 215px;
+    border: 1px solid rgba(255, 255, 255. 0.7);
+    border-radius: 50%;
+
+    box-shadow: 
+           -64px 285px 0 -1px transparent,
+           -64px 285px 0 0 rgba(255, 255, 255, 0.7)
+}
+.wlltvw > * {
+    position: relative;
+    z-index: 2;
+}
+.avlb{
+    font-size: 11px;
+    font-weight: 400;
+    color: rgba(174, 184, 213, 1);
+    position: relative; left: 33px;
+    top: 33px;
+}
+.numimp{
+    font-size: 30px;
+    font-weight: 700;
+    position: relative; left: 32px;
+    top: 19px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.eyebtn{
+    position: absolute;
+    top: 30px;
+    right: 25px;
+    height: 46px;
+    width: 46px;
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.1);
+    color: rgba(220, 229, 253, 1);
+    font-size: 15px;
+    cursor: pointer;
+    z-index: 5;
+}
+.eyebtn:hover{
+    background: rgba(255, 255, 255, 0.18);
+}
+.wltid{
+    font-size: 11px;
+    font-weight: 400;
+    color: rgba(153, 168, 205, 1);
+    position: relative; left: 33px;
+    top: 15px;
+}
+.wltid span{
+    position: relative; left: 2px;
+    bottom: 1px;
+} 
+.wlltall{
+    position: relative; left: 105px;
+    bottom: 6px;
+    align-items: center;
+    display: flex;
+    gap: 12px;
+    width: max-content;
+}
+.psmid{
+    font-size: 10px;
+    font-weight: 700;
+    color: rgba(220, 226, 245, 1);
+    position: relative; bottom: 11.5px;
+    right: 15px;
+}
+.copybtn{
+    background: transparent;
+    border: none;
+    color: rgba(174, 184, 213, 1);
+    font-size: 19px;
+    cursor: pointer;
+    position: relative; bottom: 11px;
+    right: 9px;
+}
+.copybtn:hover{
+    color: rgba(255, 255, 255);
+}
+.fndwlt{
+    position: relative; left: 33px;
+    top: 10px;
+    height: 42px;
+    width: 146px;
+    border-radius: 10px;
+    border: none;
+}
+.plus{
+    position: relative; right: 5px;
+    font-size: 18px;
+    top: 1px;
+}
+.fwt{
+    color: #08184b;
+}
+.hsty{
+    position: relative; left: 50px;
+    top: 10px;
+    height: 42px;
+    width: 146px;
+    border-radius: 10px;
+    border: none;
+    background: color(srgb 1 1 1 / 0.1);
+    color: rgba(255, 255, 255);
+}
+.hstylog{
+    position: relative; right: 10px;
+    top: 3px;
+}
+.hsty span{
+    position: relative; top: 1px;
+    right: 3px;
+}
+.dwndot{
+    background: rgba(23, 33, 59, 0.3);
+    border: 1px solid rgba(153, 168, 205, 0.3);
+    height: 105px;
+    width: 105px;
+    border-radius: 50%;
+    margin: 0 auto;
+    position: absolute; right: 130px;
+    bottom: -55px;
+}
+.updot{
+    margin-left: auto;
+    background: transparent;
+    border: 1px solid rgba(153, 168, 205, 0.3);
+    height: 170px;
+    width: 170px;
+    border-radius: 50%;
+    position: relative; bottom: 260px;
+    right: 55px;
+}
+.spddat{
+    height: 275.5px;
+    width: 555px;
+    border: 1px solid rgba(221, 228, 242, 0.85);
+    border-radius: 20px;
+    margin-left: auto;
+    position: relative; bottom: 450px;
+    right: 15px;
+}
+.sow{
+    color: #15213c;
+    font-size: 17px;
+    font-weight: 400;
+    position: relative; left: 20px;
+    top: 10px;
+}
+.datyer{
+    font-size: 12px;
+    color: #64718b;
+    font-weight: 400;
+    position: relative; left: 20px;
+    top: 10px;
+}
+.monly{
+    height: 34px;
+    width: 91px;
+    border: 1px solid #ddE4F2;
+    border-radius: 8px;
+    margin-left: auto;
+    position: relative; right: 20px;
+    bottom: 55px;
+}
+.echmon{
+    color: #64718b;
+    text-align: center;
+    position: relative; top: 2px;
+    right: 5px;
+    font-size: 10px;
+    font-weight: 400;
+}
+.echmonlog{
+    position: relative; bottom: 15px;
+    right: 10px;
+    display: flex;
+    justify-self: end; 
+}
+.inupsep{
+    height: 1px;
+    width: 250px;
+    background: rgba(153, 168, 205, 0.3);
+    position: relative; bottom: 20px;
+    left: 20px;
+}
+.ttspnd{
+    font-size: 12px;
+    color: #64718b;
+    position: relative; bottom: 23px;
+    left: 23px;
+}
+.spndbal{
+    color: #15213c;
+    font-size: 19px;
+    position: relative; left: 27px;
+    bottom: 30px;
+    font-weight: 700;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.dntlog{
+    position: relative; bottom: 42px;
+    left: 27px;
+}
+.trnprcnt{
+    color: rgba(21, 128, 93, 1);
+    font-size: 11px;
+    font-weight: 400;
+    position: relative; left: 37px;
+    bottom: 67.5px;
+}
+.centsep{
+    height: 77px;
+    width: 1px;
+    background: rgba(153, 168, 205, 0.3);
+    margin: 0 auto;
+    position: relative; bottom: 150px;
+    right: 97px;
+}
+.tsns{
+    color: #64718b;
+    font-size: 12px;
+    font-weight: 400;
+    text-align: center;
+    position: relative; bottom: 234px; 
+    right: 40px;
+}
+.trncount{
+    color: #15213c;
+    position: relative; bottom: 237px;
+    right: 61px;
+    text-align: center;
+    font-size: 19px;
+    font-weight: 700;
+}
+.succount{
+    color: #64718b;
+    font-size: 11px;
+    font-weight: 400;
+    text-align: center;
+    position: relative; bottom: 237px;
+    right: 65px;
+}
+.sucupdt{
+    color: #64718b;
+    font-size: 12px;
+    font-weight: 400;
+    text-align: center;
+    position: relative; bottom: 262.99px;
+    right: 31px;
+}
+.indnsep{
+    height: 1px;
+    width: 250px;
+    background: rgba(153, 168, 205, 0.3);
+    position: relative; bottom: 265px;
+    left: 23px;
+}
+.alldy{
+    display: flex;
+    position: relative; bottom: 227px;
+    left: 25px;
+}
+.monscale{
+    height: 25.07px;
+    width: 23.906px;
+    background: #2458f6;
+    border-radius: 4px 4px 0 0 ;
+    position: relative; top: 5px;
+}
+.montxt{
+    color: rgba(154, 165, 186, 1);
+    font-size: 10px;
+    font-weight: 400;
+    position: relative; top: 25px;
+    right: 22px;
+}
+.tuescale{
+    background: #2458f6;
+    width: 23.898px;
+    height: 32.484px;
+    border-radius: 4px 4px 0 0 ;
+    position: relative; bottom: 2px;
+    right: 5px;
+}
+.tuetxt{
+    color: rgba(154, 165, 186, 1);
+    font-size: 10px;
+    font-weight: 400;
+    position: relative; right: 5px;
+}
+.wedscale{
+    background: #2458f6;
+    width: 23.906px;
+    height: 21.656px;
+    border-radius: 4px 4px 0 0 ;
+    position: relative; top: 9px;
+    right: 5px;
+}
+.wedtxt{
+    color: rgba(154, 165, 186, 1);
+    font-size: 10px;
+    font-weight: 400;
+}
+.thurscale{
+    background: #2458f6;
+    height: 39.328px;
+    width: 23.898px;
+    border-radius: 4px 4px 0 0 ;
+    position: relative; bottom: 9px;
+    right: 8px;
+}
+.thurtxt{
+    color: rgba(154, 165, 186, 1);
+    font-size: 10px;
+    font-weight: 400;
+    position: relative; top: 25px;
+    right: 29px;
+}
+.friscale{
+    background: #2458f6;
+    height: 29.633px;
+    width: 23.898px;
+    border-radius: 4px 4px 0 0 ;
+    position: relative; right: 10px;
+    top: 1px;
+}
+.fritxt{
+    color: rgba(154, 165, 186, 1);
+    font-size: 10px;
+    font-weight: 400;
+    position: relative; top: 25px;
+    right: 30px;
+}
+.satscale{
+    height: 43.313px;
+    width: 23.898px;
+    background: #f59a23;
+    border-radius: 4px 4px 0 0 ;
+    position: relative; bottom: 13px;
+    right: 5px;
+}
+.sattxt{
+    font-size: 10px;
+    font-weight: 400;
+    color: rgba(154, 165, 186, 1);
+}
+.sunscale{
+    background: #2458f6;
+    height: 34.766px;
+    width: 23.898px;
+    border-radius: 4px 4px 0 0 ;
+    position: relative; bottom: 4px;
+}
+.suntxt{
+    color: rgba(154, 165, 186, 1);
+    font-size: 10px;
+    font-weight: 400;
+    position: relative; top: 25px;
+    right: 20px;
+}
+.tuetxt,
+.wedtxt,
+.sattxt{
+    position: relative; top: 25px;
+    right: 25px;
+}
+.rightsep{
+    background: rgba(153, 168, 205, 0.3);
+    height: 100px;
+    width: 1px;
+    margin-left: auto;
+    position: relative; bottom: 360px; 
+    right: 257px;
+}
+.ecd{
+    position: relative; bottom: 530px;
+    left: 317px;
+}
+.etylog{
+    background: #2458f6;
+    height: 7px;
+    width: 7px;
+    border-radius: 2px;
+    position: relative; top: 45px;
+}
+.electt{
+    font-size: 11px;
+    color: #15213c;
+    font-weight: 500;
+    position: relative; top: 23px;
+    left: 20px;
+}
+.electtamnt{
+    color: #15213c;
+    font-size: 11px;
+    font-weight: 700;
+    text-align: right;
+    position: relative; right: 380px;
+    top: 3px;
+}
+.etyprog{
+    background: rgba(238, 241, 247, 1);
+    height: 5px;
+    width: 173.3828px;
+}
+.etyprogcol{
+    height: 5px;
+    width: 72.82px;
+    background: #2458f6;
+    position: relative; bottom: 5px;
+    border-radius: 5px;
+}
+.cbtlog{
+    background: #f59a23;
+    height: 7px;
+    width: 7px;
+    border-radius: 2px;
+    position: relative; top: 20px;
+}
+.cabtv{
+    font-size: 11px;
+    color: #15213c;
+    font-weight: 500;
+    position: relative; left: 20px;
+}
+.cabtvamnt{
+    color: #15213c;
+    font-size: 11px;
+    font-weight: 700;
+    text-align: right;
+    position: relative; right: 380px;
+    bottom: 17px;
+}
+.cbtprog{
+    background: rgba(238, 241, 247, 1);
+    height: 5px;
+    width: 173.3828px;
+    position: relative; bottom: 20px;
+}
+.cbtprogcol{
+    background: #f59a23;
+    height: 5px;
+    width: 57.211px;
+    border-radius: 5px;
+    position: relative; bottom: 25px;
+}
+.daalog{
+    background: #08184b;
+    height: 7px;
+    width: 7px;
+    border-radius: 2px;
+    position: relative; top: 10px;
+}
+.datair{
+    font-size: 11px;
+    color: #15213c;
+    font-weight: 500;
+    position: relative; left: 20px;
+    bottom: 10px;
+}
+.datairamnt{
+    font-size: 11px;
+    font-weight: 700;
+    color: #15213c;
+    text-align: right;
+    position: relative; right: 380px;
+    bottom: 27px;
+}
+.daaprog{
+    background: rgba(238, 241, 247, 1);
+    height: 5px;
+    width: 173.3828px;
+    position: relative; bottom: 30px;
+}
+.daaprogcol{
+    background: #08184b;
+    height: 5px;
+    width: 43.344px;
+    border-radius: 5px;
+    position: relative; bottom: 35px;
+}
+.paymn{
+    height: 307px;
+    width: 1065px;
+    border: 1px solid rgba(36, 88, 246, 0.16);
+    border-radius: 20px;
+    position: relative; bottom: 500px;
+    right: 500px;
+}
+.paymtbtns{
+    position: relative; left: 20px;
+    bottom: 3px;
+    display: grid;
+    grid-template-columns: repeat(3, 300px);
+    gap: 20px;
+}
+.paymtbtns button{
+    transition: transform 0.3s ease;
+}
+.paymtbtns button:hover{
+    transform: scale(1.1);
+}
+.pep{
+    position: relative; left: 33px;
+    top: 19px;
+}
+.pbas{
+    color: #15213c;
+    font-size: 18px;
+    font-weight: 500;
+}
+.eyntp{
+    color: #64718b;
+    font-size: 12px;
+    font-weight: 400;
+    position: relative; bottom: 3px;
+}
+.vas{
+    text-align: right;
+    color: #2458f6;
+    font-size: 12px;
+    font-weight: 700;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+    position: relative; bottom: 40px;
+    right: 35px;
+}
+.vas span{
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+.vas:hover span{
+    transform: translateX(10px);
+}
+.airbtn,
+.datbtn,
+.elecbtn,
+.cetvbtn,
+.ftsbtn,
+.mssbtn{
+    height: 86px;
+    width: 288.664px;
+    border: 1px solid #ddE4F2;
+    border-radius: 14px;
+    background: rgba(255, 255, 255);
+}
+.bmee{
+    display: none;
+}
+.airlogback{
+    background: rgba(238, 242, 255, 1);
+    height: 42px;
+    width: 42px;
+    border-radius: 12px;
+    justify-content: center;
+    align-content: center;
+    position: relative; top: 15px;
+}
+.airbtnlog,
+.datbtnlog,
+.elecbtnlog,
+.cetvbtnlog{
+    position: relative; top: 3px;
+}
+.amm{
+    position: relative; bottom: 40px;
+    left: 55px;
+    text-align: left;
+}
+.airbtntxt,
+.dta,
+.ectty,
+.cetvtxt,
+.fts,
+.mees{
+    color: #15213c;
+    font-size: 12px;
+    font-weight: 600;
+}
+.maga,
+.dwamp,
+.dgas,
+.darr,
+.eibam{
+    color: #64718b;
+    font-size: 11px;
+    font-weight: 400;
+    position: relative; bottom: 5px;
+}
+.rgtback{
+    background: rgba(243, 246, 255, 1);
+    height: 18px;
+    width: 70px;
+    border-radius: 999px;
+    position: relative; bottom: 80px;
+    left: 155px;
+}
+.itu{
+    font-size: 8px;
+    position: relative; top: 5px;
+    color: #64718b;
+}
+.chelog{
+    position: relative; bottom: 95px;
+    left: 117px;
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+.airbtn:hover .chelog,
+.datbtn:hover .chelog,
+.elecbtn:hover .chelog,
+.cetvbtn:hover .chelog,
+.ftsbtn:hover .chelog,
+.mssbtn:hover .chelog{
+    transform: translateX(10px);
+}
+.datlogback{
+    background: rgba(238, 242, 255, 1);
+    height: 42px;
+    width: 42px;
+    border-radius: 12px;
+    justify-content: center;
+    align-content: center;
+    position: relative; top: 15px;
+}
+.ddm,
+.eia,
+.cds,
+.fdr,
+.meb{
+    position: relative; bottom: 40px;
+    left: 55px;
+    text-align: left;
+}
+.eleclogback,
+.cetvlogback{
+    background: rgba(255, 244, 230, 1);
+    height: 42px;
+    width: 42px;
+    border-radius: 12px;
+    justify-content: center;
+    align-content: center;
+    position: relative; top: 15px;
+}
+.ieam{
+    font-size: 9px;
+    font-weight: 400;
+    color: #64718b;
+    position: relative; bottom: 5px;
+}
+.ftslogback{
+    background: rgba(234, 247, 252, 1);
+    height: 42px;
+    width: 42px;
+    border-radius: 12px;
+    justify-content: center;
+    align-content: center;
+    position: relative; top: 15px;
+}
+.msslogback{
+    height: 42px;
+    width: 42px;
+    background: rgba(237, 240, 248, 1);
+    border-radius: 12px;
+    justify-content: center;
+    align-content: center;
+    position: relative; top: 15px;
+}
+.rptpym{
+    height: 296px;
+    width: 1068px;
+    border: 1px solid rgba(221, 228, 242, 0.85);
+    position: relative; right: 500px;
+    bottom: 450px;
+    border-radius: 20px;
+}
+.qpc{
+    position: relative; left: 33px;
+    top: 10px;
+}
+.qrp{
+    font-size: 16px;
+    color: #15213c;
+}
+.pyfu{
+    color: #64718b;
+    font-size: 12px;
+    font-weight: 400;
+    position: relative; bottom: 5px;
+}
+.pes{
+    text-align: right;
+    color: #64718b;
+    font-size: 11px;
+    font-weight: 600;
+    position: relative; right: 25px;
+    bottom: 50px;
+}
+.midd{
+    display: grid;
+    grid-template-columns: repeat(3, 330px);
+    position: relative; right: 1010px;
+    bottom: 10px;
+}
+.mrp{
+    border: 1px solid #ddE4F2;
+    border-radius: 14px;
+    height: 186px;
+    width: 288.6641px;
+}
+.maelogback{
+    background: rgba(238, 242, 255, 1);
+    height: 42px;
+    width: 42px;
+    border-radius: 12px;
+    justify-content: center;
+    align-content: center;
+    position: relative; left: 10px;
+    top: 10px;
+}
+.mrponelog{
+    position: relative; left: 15px;
+    top: 3px;
+}
+.maaee{
+    font-size: 12px;
+    font-weight: 700;
+    color: #15213c;
+    text-align: center;
+    position: relative; right: 47px;
+    bottom: 37px;
+}
+.mnaa{
+    color: #64718b;
+    font-size: 10px;
+    font-weight: 500;
+    text-align: center;
+    position: relative; bottom: 45px;
+    right: 55px;
+}
+.onmnybac{
+    height: 23px;
+    width: 53.1484px;
+    background: rgba(238, 242, 255, 1);
+    border-radius: 8px;
+    margin-left: auto;
+    position: relative; bottom: 79px;
+    right: 20px;
+}
+.toky,
+.secrep,
+.ftnfve{
+    font-size: 10px;
+    color: #2458f6;
+    font-weight: 700;
+    text-align: center;
+    position: relative; top: 6px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.rlprec{
+    background: #f5f7ff;
+    height: 50px;
+    width: 254.6636px;
+    border-radius: 10px;
+    position: relative; bottom: 55px;
+    left: 15px;
+}
+.rzse,
+.mdfr,
+.sdone{
+    position: relative; top: 10px;
+    left: 15px;
+}
+.rpt,
+.mnr,
+.snr{
+    font-size: 10px;
+    font-weight: 500;
+    color: #64718b;
+}
+.rptnum,
+.mnrnum,
+.snrnum{
+    color: #15213c;
+    font-size: 11px;
+    font-weight: 700;
+    position: relative; bottom: 5px;
+}
+.ltooz{
+    position: relative; bottom: 37px;
+    right: 33px;
+    text-align: right;
+}
+.lpt{
+    color: #64718b;
+    font-size: 10px;
+    font-weight: 500;
+}
+.lptnum{
+    color: #15213c;
+    font-size: 11px;
+    position: relative; right: 21px;
+    bottom: 5px;
+    font-weight: 700;
+}
+.pdd{
+    color: #64718b;
+    font-size: 11px;
+    font-weight: 500;
+    position: relative; bottom: 15px;
+    left: 10px;
+}
+.pdddtt{
+    color: #64718b;
+    font-size: 11px;
+    font-weight: 500;
+    position: relative; left: 35px;
+    bottom: 37.5px;
+}
+.rptbtnone{
+    height: 32px;
+    width: 82px;
+    background: #2458f6;
+    border-radius: 9px;
+    border: none;
+    justify-self: end;
+    position: relative; left: 170px;
+    bottom: 75px;
+    transition: transform 0.3s ease;
+}
+.rptbtnone:hover{
+    transform: scale(1.1);
+}
+.rptbtnlog{
+    position: relative; right: 20px;
+    top: 7px;
+}
+.rptone{
+    font-size: 11px;
+    color: #fff;
+    font-weight: 600;
+    text-align: center;
+    position: relative; bottom: 20px;
+    left: 10px;
+
+}
+.iii{
+    border: 1px solid #ddE4F2;
+    height: 186px;
+    width: 288.6641px;
+    border-radius: 14px;
+}
+.iiilogback{
+    background: rgba(255, 244, 230, 1);
+    height: 42px;
+    width: 42px;
+    border-radius: 12px;
+    justify-content: center;
+    align-content: center;
+    position: relative; left: 10px;
+    top: 12px;
+}
+.iidc{
+    position: relative; left: 61px;
+    bottom: 35px;
+}
+.iec{
+    color: #15213c;
+    font-size: 12px;
+    font-weight: 700;
+}
+.ieic{
+    font-size: 10px;
+    font-weight: 500;
+    color: #64718b;
+    position: relative; bottom: 7px;
+}
+.lpttwo{
+    font-size: 11px;
+    color: #15213c;
+    font-weight: 700;
+    position: relative; right: 15.5px;
+    bottom: 3px;
+}
+.pddtwo{
+    color: #64718b;
+    font-size: 11px;
+    font-weight: 500;
+    position: relative; bottom: 17px;
+    left: 10px;
+    text-align: left;
+}
+.pdddttwo{
+    color: #64718b;
+    font-weight: 500;
+    font-size: 11px;
+    text-align: left;
+    position: relative; bottom: 39.5px;
+    left: 37px;
+}
+.rptbtntwo{
+    background: #2458f6;
+    height: 32px;
+    width: 82px;
+    border: none;
+    border-radius: 9px;
+    position: relative; bottom: 75px;
+    left: 168px;
+    transition: transform 0.3s ease;
+}
+.rptbtntwo:hover{
+    transform: scale(1.1);
+}
+.ddct{
+    height: 186px;
+    width: 288.6641px;
+    border: 1px solid #ddE4F2;
+    border-radius: 14px;
+}
+.ddctlogback{
+    height: 42px;
+    width: 42px;
+    background: rgba(234, 248, 242, 1);
+    border-radius: 12px;
+    justify-content: center;
+    align-content: center;
+    position: relative; top: 15px;
+    left: 12px;
+}
+.ddctlog{
+    position: relative; left: 12px;
+    top: 3px;
+}
+.dsdc{
+    position: relative; left: 65px;
+    bottom: 32px;
+}
+.dsn{
+    color: #15213c;
+    font-size: 12px;
+    font-weight: 700;
+}
+.dscpt{
+    color: #64718b;
+    font-size: 10px;
+    font-weight: 500;
+    position: relative; bottom: 7px;
+}
+.ddctdnbac{
+    height: 23px;
+    width: 57.2969px;
+    background: rgba(238, 242, 255, 1);
+    border-radius: 8px;
+    position: relative; left: 145px;
+    bottom: 35px;
+}
+.rlprecthree{
+    background: #f5f7ff;
+    height: 50px;
+    width: 254.6636px;
+    border-radius: 10px;
+    position: relative; bottom: 25px;
+    right: 48px;
+}
+.lonzee{
+    text-align: right;
+    position: relative; bottom: 37px;
+    right: 30px;
+}
+.lptthree{
+    font-size: 11px;
+    font-weight: 700;
+    color: #15213c;
+}
+.pddthree{
+    font-size: 11px;
+    font-weight: 500;
+    color: #64718b;
+    position: relative; bottom: 20px;
+}
+.pdddthree{
+    color: #64718b;
+    font-size: 11px;
+    font-weight: 500;
+    position: relative; bottom: 42px;
+    left: 26px;
+}
+.rptbtnthree{
+    height: 32px;
+    width: 82px;
+    background: #2458f6;
+    border: none;
+    border-radius: 9px;
+    position: relative; bottom: 75px;
+    left: 177px;
+    transition: transform 0.3s ease;
+}
+.rptbtnthree:hover{
+    transform: scale(1.1);
+}
+.rcnttrnn{
+    height: 630px;
+    width: 1069px;
+    border: 1px solid rgba(221, 228, 242, 0.85);
+    position: relative; top: 67px;
+    right: 57px;
+    border-radius: 20px;
+}
+.rya{
+    position: relative; left: 20px;
+    top: 10px;
+}
+.rss{
+    color: #15213c;
+    font-size: 15px;
+    font-weight: 500;
+}
+.ylwa{
+    font-size: 11px;
+    font-weight: 500;
+    color: #64718b;
+    position: relative; bottom: 5px;
+}
+.vats{
+    text-align: right;
+    color: #2458f6;
+    font-size: 12px;
+    font-weight: 600;
+    position: relative; right: 30px;
+    bottom: 35px;
+}
+.aspfbac{
+    border-top: 1px solid #ddE4F2;
+    border-bottom: 1px solid #ddE4F2;
+    height: 65px;
+    width: 946px;
+    background: rgba(251, 252, 255, 1);
+    margin: 0 auto;
+    align-items: center;
+    box-sizing: border-box;
+    display: flex;
+}
+.sts{
+    position: static;
+    margin-left: 30px;
+}
+.stsinn{
+    height: 37px;
+    width: 240px;
+    border-radius: 10px;
+    border: 1px solid #ddE4F2;
+    background: #fff;
+    text-align: center;
+}
+.aspf{
+    display: flex;
+    gap: 25px;
+    position: relative; left: 30px;
+    flex: 1;
+}
+.all,
+.scl,
+.pnd,
+.fld{
+    font-size: 11px;
+    color: #64718b;
+    font-weight: 700;
+}
+.aspflogdi{
+    display: flex;
+    margin-left: auto;
+    position: relative; right: 60px;
+    top: 5px;
+}
+.aspflog{
+    height: 22px;
+    width: 22px;
+}
+.tdat{
+    background: rgba(251, 252, 255, 1);
+    border-bottom: 1px solid #ddE4F2;
+    height: 36.5px;
+    width: 421.836px;
+    display: flex;
+    gap: 177px;
+}
+.tnsn,
+.date{
+    font-size: 10px;
+    font-weight: 600;
+    color: rgba(139, 150, 170, 1);
+    position: relative; left: 33px;
+    top: 3px;
+}
+.rrebac{
+    background: rgba(251, 252, 255, 1);
+    border-bottom: 1px solid #ddE4F2;
+    height: 36.5px;
+    width: 131.164px;
+    margin: 0 auto;
+    position: relative; bottom: 47px;
+    right: 15px;
+}
+.rre{
+    color: rgba(139, 150, 170, 1);
+    font-size: 10px;
+    font-weight: 700;
+    position: relative; top: 13px;
+    left: 13px;
+}
+.stssbac{
+    background: rgba(251, 252, 255, 1);
+    border-bottom: 1px solid #ddE4F2;
+    height: 36.5px;
+    width: 136.844px;
+    margin-left: auto;
+    position: relative; right: 312px;
+    bottom: 95px;
+}
+.stss,
+.amnt{
+    color: rgba(139, 150, 170, 1);
+    font-size: 10px;
+    font-weight: 700;
+    position: relative; top: 10px;
+    left: 10px;
+}
+.amntbac{
+    height: 36.5px;
+    width: 136.844px;
+    border-bottom: 1px solid #ddE4F2;
+    background: rgba(251, 252, 255, 1);
+    margin-left: auto;
+    position: relative; right: 137px;
+    bottom: 142px;
+}
+.empt{
+    height: 36.5px;
+    width: 99.594px;
+    border-bottom: 1px solid #ddE4F2;
+    background: rgba(251, 252, 255, 1);
+    margin-left: auto;
+    position: relative; bottom: 179.5px;
+    right: 5px;
+}
+.mamo{
+    border-bottom: 1px solid #ddE4F2;
+    height: 60px;
+    width: 421.836px;
+    position: relative; bottom: 167px;
+}
+.mamologbac{
+    height: 33px;
+    width: 33px;
+    border-radius: 10px;
+    background: rgba(238, 242, 255, 1);
+    align-items: center;
+    align-content: center;
+    display: flex;
+    justify-content: center;
+    position: relative; top: 10px;
+    left: 30px;
+}
+.mamoinn{
+    display: flex;
+    gap: 155px;
+    position: relative; left: 74px;
+    bottom: 30px;
+}
+.mnaitm,
+.iieec,
+.wfwt,
+.dsct,
+.abda{
+    color: #15213c;
+    font-size: 11px;
+    font-weight: 700;
+    position: relative; bottom: 5px;
+}
+.aime,
+.elctty,
+.waet,
+.cbtv,
+.daat{
+    font-size: 10px;
+    font-weight: 700;
+    color: #64718b;
+    position: relative; top: 5px;
+}
+.mtoofv,
+.mtooom,
+.mtofv,
+.mtofvv,
+.mtom{
+    color: #15213c;
+    font-size: 11px;
+    font-weight: 700;
+    position: relative; right: 8px;
+    bottom: 5px;
+}
+.mtoofv{
+    position: relative; bottom: 6.5px;
+}
+.oniam,
+.oonm,
+.elm,
+.ztrep,
+.zsim{
+    font-size: 10px;
+    font-weight: 700;
+    color: #64718b;
+    position: relative; top: 9px;
+}
+.oniam{
+    position: relative; top: 7.5px;
+}
+.peisione{
+    border-bottom: 1px solid #ddE4F2;
+    height: 60px;
+    width: 131.164px;
+    margin: 0 auto;
+    position: relative; bottom: 237.5px;
+    right: 15px;
+}
+.peisitxton{
+    color: #64718b;
+    font-size: 9px;
+    font-weight: 600;
+    position: relative; left: 15px;
+    top: 20px;
+}
+.sucsecone{
+    height: 60px;
+    width: 136.844px;
+    border-bottom: 1px solid #ddE4F2;
+    margin: 0 auto;
+    margin-top: -300px;
+    position: relative; left: 154px;
+    top: 3px;
+}
+.sucleone{
+    height: 5px;
+    width: 5px;
+    background: rgba(21, 128, 93, 1);
+    border-radius: 50%;
+    position: relative; top: 9px;
+    left: 7px;
+}
+.sucbacone{
+    height: 22px;
+    width: 69px;
+    border-radius: 20px;
+    background: rgba(234, 248, 242, 1);
+    position: relative; top: 10px;
+}
+.suctxtone{
+    color: rgba(21, 128, 93, 1);
+    font-size: 9px;
+    font-weight: 700;
+    text-align: center;
+    position: relative; bottom: 7.5px;
+} 
+.amntbacone{
+    height: 60px;
+    width: 136.844px;
+    border-bottom: 1px solid #ddE4F2;
+    margin-left: auto;
+    position: relative; right: 135px;
+    bottom: 67px;
+}
+.alamntone{
+    font-size: 10px;
+    font-weight: 500;
+    color: #15213c;
+    position: relative; top: 20px;
+    left: 5px;
+}
+.emptbacone{
+    height: 37px;
+    width: 99.594px;
+    border-bottom: 1px solid #ddE4F2;
+    margin-left: auto;
+    position: relative; bottom: 145px;
+    right: 5.5px;
+}
+.empttxtone{
+    font-size: 40px;
+    font-weight: 700;
+    color: #15213c;
+    position: relative; bottom: 30px;
+    left: 5px;
+}
+.iemo{
+    height: 60px;
+    width: 421.836px;
+    border-bottom: 1px solid #ddE4F2;
+    position: relative; bottom: 130px;
+}
+.iemologbac{
+    height: 33px;
+    width: 33px;
+    background: rgba(238, 242, 255, 1);
+    border-radius: 10px;
+    justify-content: center;
+    align-content: center;
+    position: relative; left: 30px;
+    top: 8px;
+}
+.iemolog{
+    position: relative; left: 11px;
+    top: 2px;
+}
+.iemz{
+    display: flex;
+    gap: 152.5px;
+    position: relative; left: 77px;
+    bottom: 30px;
+}
+.mtooom{
+    position: relative; bottom: 6px;
+}
+.oonm{
+    position: relative; top: 7.5px;
+}
+.peisitwo{
+    height: 60px;
+    width: 131.164px;
+    border-bottom: 1px solid #ddE4F2;
+    position: relative; bottom: 200px;
+    right: 16px;
+    margin: auto;
+}
+.peisitxtto{
+    color: #64718b;
+    font-size: 9px;
+    font-weight: 600;
+    position: relative; top: 17px;
+    left: 18px;
+}
+.sucsectwo{
+    height: 60px;
+    width: 136.844px;
+    border-bottom: 1px solid #ddE4F2;
+    margin-top: -277px;
+    position: relative; left: 621.5px;
+    top: 16px;
+}
+.sucbactwo{
+    height: 22px;
+    width: 69px;
+    background: rgba(234, 248, 242, 1);
+    border-radius: 20px;
+    position: relative; top: 12px;
+}
+.sucletwo{
+    width: 5px;
+    height: 5px;
+    background: rgba(21, 128, 93, 1);
+    border-radius: 50%;
+    position: relative; top: 8.3px;
+    left: 6.5px;
+}
+.suctxttwo{
+    font-size: 9px;
+    font-weight: 700;
+    color: rgba(21, 128, 93, 1);
+    text-align: center;
+    position: relative; bottom: 8px;
+}
+.amntbactwo{
+    height: 60px;
+    width: 136.844px;
+    border-bottom: 1px solid #ddE4F2;
+    margin-top: -59px;
+    position: relative; left: 798px;
+}
+.alamnttwo{
+    font-size: 10px;
+    font-weight: 500;
+    color: #15213c;
+    position: relative; top: 19px;
+    left: 8px;
+}
+.emptbactwo{
+    height: 60px;
+    width: 99.594px;
+    border-bottom: 1px solid #ddE4F2;
+    margin-left: auto;
+    position: relative; bottom: 100px;
+    right: 6px;
+}
+.empttxttwo{
+    font-size: 40px;
+    font-weight: 700;
+    color: #15213c;
+    position: relative; left: 5.7px;
+}
+.wwmel{
+    height: 60px;
+    width: 421.836px;
+    border-bottom: 1px solid #ddE4F2;
+    position: relative; top: 439px;
+    right: 386px;
+}
+.wwmellogbac{
+    height: 33px;
+    width: 33px;
+    background: rgba(238, 242, 255, 1);
+    border-radius: 10px;
+    justify-content: center;
+    align-content: center;
+    position: relative; left: 30px;
+    top: 5px;
+}
+.wwmellog{
+    position: relative; left: 9px;
+    top: 2px;
+}
+.wmwel{
+    display: flex;
+    gap: 148.5px;
+    position: relative; left: 75px;
+    bottom: 30px;
+}
+.mtofv{
+    position: relative; bottom: 6px;
+}
+.elm{
+    position: relative; top: 7.5px;
+}
+.peisithree{
+    height: 60px;
+    width: 131.164px;
+    border-bottom: 1px solid #ddE4F2;
+    margin-top: 438px;
+    position: relative; right: 262.5px;
+}
+.peisitxttre{
+    font-size: 9px;
+    font-weight: 600;
+    color: #64718b;
+    position: relative; left: 19.5px;
+    top: 12px;
+}
+.sucsecthree{
+    border-bottom: 1px solid #ddE4F2;
+    height: 60px;
+    width: 136.844px;
+    margin-left: auto;
+    position: relative; left: 372.7px;
+    bottom: 193px;
+}
+.sucbacthree{
+    height: 22px;
+    width: 69px;
+    background: rgba(234, 248, 242, 1);
+    border-radius: 20px;
+    position: relative; top: 15px;
+    left: 2.7px;
+}
+.suclethree{
+    height: 5px;
+    width: 5px;
+    background: rgba(21, 128, 93, 1);
+    border-radius: 50%;
+    position: relative; left: 8.5px;
+    top: 9px;
+}
+.suctxtthree{
+    font-size: 9px;
+    font-weight: 700;
+    color: rgba(21, 128, 93, 1);
+    text-align: center;
+    position: relative; bottom: 7px;
+    left: 2px;
+}
+.amntbacthree{
+    border-bottom: 1px solid #ddE4F2;
+    height: 60px;
+    width: 136.844px;
+    margin-left: auto;
+    position: relative; bottom: 193px;
+    left: 221px;
+}
+.alamntthree{
+    font-weight: 500;
+    font-size: 10px;
+    color: rgba(21, 128, 93, 1);
+    position: relative; left: 6.7px;
+    top: 7px;
+}
+.emptbacthree{
+    height: 60px;
+    width: 99.594px;
+    border-bottom: 1px solid #ddE4F2;
+    margin-left: auto;
+    position: relative; bottom: 193px;
+    left: 20px;
+}
+.empttxtthree{
+    font-size: 40px;
+    font-weight: 700;
+    color: #15213c;
+    position: relative; bottom: 49px;
+    left: 4px;
+}
+.dmcz{
+    height: 60px;
+    width: 421.836px;
+    border-bottom: 1px solid #ddE4F2;
+    margin-top: 665px;
+
+}
+.dmczlogbac{
+    height: 33px;
+    width: 33px;
+    background: rgba(238, 242, 255, 1);
+    border-radius: 10px;
+    justify-content: center;
+    align-content: center;
+    position: relative; left: 31px;
+    top: 10px;
+}
+.dmczlog{
+    position: relative; left: 8.5px;
+    top: 3px;
+}
+.dcmz{
+    display: flex;
+    gap: 128.9px;
+    position: relative; left: 75px;
+    bottom: 26px;
+}
+.mtofvv{
+    position: relative; bottom: 4.7px;
+}
+.ztrep{
+    position: relative; top: 7.5px;
+}
+.peisifour{
+    height: 60px;
+    width: 131.164px;
+    border-bottom: 1px solid #ddE4F2;
+    margin: 0 auto;
+    position: relative; left: 311.5px;
+    bottom: 87.5px;
+}
+.peisitxtfo{
+    font-size: 9px;
+    font-weight: 600;
+    color: #64718b;
+    position: relative; left: 17.5px;
+    top: 20px;
+}
+.sucsecfour{
+    height: 60px;
+    width: 136.844px;
+    border-bottom: 1px solid #ddE4F2;
+    position: relative; bottom: 148.5px;
+    left: 338.7px;
+    margin-left: auto;
+}
+.sucbacfour{
+    height: 22px;
+    width: 69px;
+    background: rgba(255, 244, 230, 1);
+    border-radius: 20px;
+    position: relative; top: 15px;
+    left: 4px;
+}
+.suclefour{
+    height: 5px;
+    width: 5px;
+    background: rgba(183, 96, 8, 1);
+    border-radius: 2.5px;
+    position: relative; top: 9px;
+    left: 11px;
+}
+.suctxtfour{
+    color: rgba(183, 96, 8, 1);
+    font-size: 10px;
+    font-weight: 700;
+    text-align: center;
+    position: relative; bottom: 9.7px;
+    left: 3px;
+}
+.amntbacfour{
+    height: 60px;
+    width: 136.844px;
+    border-bottom: 1px solid #ddE4F2;
+    position: relative; bottom: 219.4px;
+    left: 518px;
+    margin-left: auto;
+}
+.alamntfour{
+    font-size: 10px;
+    font-weight: 500;
+    color: #15213c;
+    position: relative; top: 20px;
+    left: 7px;
+}
+.emptbacfour{
+    height: 60px;
+    width: 99.594px;
+    border-bottom: 1px solid #ddE4F2;
+    margin-left: auto;
+    position: relative; bottom: 319.5px;
+    left: 645px;
+}
+.empttxtfour{
+    font-size: 40px;
+    font-weight: 700;
+    color: #15213c;
+    position: relative; left: 4.5px;
+    bottom: 5px;
+}
+.admz{
+    height: 60px;
+    width: 421.836px;
+    border-bottom: 1px solid #ddE4F2;
+    position: relative; top: 15px;
+}
+.admzbaclog{
+    height: 33px;
+    width: 33px;
+    border-radius: 10px;
+    background: rgba(238, 242, 255, 1);
+    justify-content: center;
+    align-content: center;
+    position: relative; left: 33px;
+    top: 10px;
+}
+.admzlog{
+    position: relative; left: 8px;
+    top: 3px;
+}
+.amdz{
+    display: flex;
+    gap: 128.7px;
+    position: relative; left: 78px;
+    bottom: 30px;
+}
+.peisifive{
+    border-bottom: 1px solid #ddE4F2;
+    height: 60px;
+    width: 131.164px;
+    position: relative; bottom: 87px;
+    left: 168px;
+    margin-left: auto;
+}
+.peisitxtfv{
+    font-size: 9px;
+    font-weight: 600;
+    color: #64718b;
+    position: relative; top: 20px;
+    left: 16px;
+}
+.sucsecfive{
+    height: 60px;
+    width: 136.844px;
+    border-bottom: 1px solid #ddE4F2;
+    position: relative; bottom: 148px;
+    left: 340px;
+    margin-left: auto;
+}
+.sucbacfive{
+    height: 22px;
+    width: 69px;
+    background: rgba(255, 240, 241, 1);
+    border-radius: 20px;
+    position: relative; top: 15px;
+    left: 7px;
+}
+.suclefive{
+    height: 5px;
+    width: 5px;
+    border-radius: 2.5px;
+    background: rgba(200, 68, 74, 1);
+    position: relative; top: 9px;
+    left: 11px;
+}
+.suctxtfive{
+    color: rgba(200, 65, 74, 1);
+    font-size: 10px;
+    font-weight: 700;
+    text-align: center;
+    position: relative; bottom: 8.5px;
+}
+.amntbacfive{
+    border-bottom: 1px solid #ddE4F2;
+    height: 60px;
+    width: 136.844px;
+    position: relative; left: 180px;
+    bottom: 32px;
+}
+.alamntfive{
+    font-size: 10px;
+    font-weight: 500;
+    color: #15213c;
+    position: relative; top: 20px;
+    left: 9px;
+}
+.emptbacfive{
+    height: 60px;
+    width: 99.594px;
+    border-bottom: 1px solid #ddE4F2;
+    position: relative; bottom: 133.3px;
+    left: 305px;
+    margin-left: auto;
+}
+.empttxtfive{
+    font-size: 40px;
+    font-weight: 700;
+    color: #15213c;
+    position: relative; left: 6.5px;
+}
+
+
+
+ @media (max-width: 600px) {
+    .lefthlne{
+        display: none;
+    }
+    .loggmob{
+        display: block;
+    }
+    .logomob{
+        height: 30px;
+        border-radius: 12px;
+    }
+    .paysmmmmob{
+        display: block;
+        color: #15213c;
+        font-size: 18px;
+        font-weight: 700;
+    }
+    .dsbd{
+        display: none;
+    }
+    .gvht{
+        text-align: left;
+        left: 10px;
+        bottom: 135px;
+    }
+    .pam{
+        display: none;
+    }
+    .hwhw{
+
+    }
+    .dow{
+        left: 10px;
+        top: 77px;
+    }
+    .orw{
+        font-size: 11px;
+        color: #64718b;
+        font-weight: 700;
+    }
+    .wlltvw{
+        left: 10px;
+        width: 350px;
+        height: 267px;
+        bottom: 130px;
+    }
+    .avlb{
+        font-size: 12px;
+        font-weight: 400;
+    }
+    .numimp{
+        font-size: 32px;
+    }
+    .wltid{
+        font-size: 11px;
+    }
+    .psmid{
+        font-size: 11px;
+        bottom: 13px;
+    }
+    .copybtn{
+        font-size: 18px;
+        bottom: 14px;
+        right: 13px;
+    }
+    .fndwlt{
+        height: 44px;
+        width: 149px;
+        left: 20px;
+    }
+    .plus{
+        top: -1px;
+    }
+    .fwt{
+        position: relative; bottom: 2px;
+    }
+    .hsty{
+        height: 44px;
+        width: 149px;
+        top: 8.8px;
+        left: 35px;
+    }
+    .dwndot{
+        background: transparent;
+        z-index: 0;
+    }
+    .pbas{
+        font-size: 17px;
+        font-weight: 400;
+    }
+    .eyntp{
+        font-size: 11px;
+        font-weight: 500;
+    }
+    .paymtbtns{
+        grid-template-columns: repeat(2, 165px);
+        gap: 20px;
+    }
+    .paymn{
+        border: none;
+        right: 540px;
+        bottom: 550px;
+    }
+    .airbtn,
+    .datbtn,
+    .elecbtn,
+    .cetvbtn,
+    .ftsbtn,
+    .mssbtn{
+        height: 126px;
+        width: 169px;
+    }
+    .airbtntxt,
+    .dta,
+    .ectty,
+    .cetvtxt,
+    .fts,
+    .mees{
+        font-size: 13px;
+        font-weight: 600;
+    }
+    .maga,
+    .dwamp,
+    .ieam,
+    .dgas,
+    .darr,
+    .eibam{
+        font-size: 10px;
+        font-weight: 400;
+    }
+    .airlogback,
+    .datlogback,
+    .eleclogback,
+    .cetvlogback,
+    .ftslogback,
+    .msslogback{
+        top: 5px;
+        left: 10px;
+    }
+    .amm,
+    .ddm,
+    .eia,
+    .cds,
+    .fdr,
+    .meb{
+        bottom: 0px;
+        left: 7px;
+    }
+    .bamm{
+        display: none;
+    }
+    .bmee{
+        display: block;
+    }
+    .maga br{
+        display: none;
+    }
+    .dwamp br{
+        display: none;
+    }
+    .ieam br{
+        display: none;
+    }
+    .dgas br{
+        display: none;
+    }
+    .darr br{
+        display: none;
+    }
+    .rgtback{
+        display: none;
+    }
+    .chelog{
+        display: none;
+    }
+    .rptpym{
+        bottom: 100px;
+    }
+
+ }
