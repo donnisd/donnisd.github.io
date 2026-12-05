@@ -2194,6 +2194,9 @@ body{
     .vas span{
         display: none
     }
+     .sers{
+         display: none
+     }
     .rptpym{
         bottom: 100px;
     }
