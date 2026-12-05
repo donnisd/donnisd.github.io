@@ -2191,11 +2191,8 @@ body{
     .vas{
         right: 633px;
     }
-    .sers{
-        display: none;
-    }
-    .vasarr{
-        display: none;
+    .vas span{
+        display: none
     }
     .rptpym{
         bottom: 100px;
