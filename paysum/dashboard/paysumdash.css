@@ -2193,7 +2193,6 @@ body{
     }
     .vas{
         right: 647px;
-        background: red;
     }
     .vas > span{
         display: none !important;
