@@ -2200,7 +2200,9 @@ body{
     }
     .vas > .seers{
         display: none !important;
-        visibility: hidden !important;
+        visibility: hidden !important
+        color: red !important;
+        background: green !important;
     }
     .sehbutt{
         display: none;
