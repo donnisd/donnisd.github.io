@@ -2036,7 +2036,7 @@ body{
     .gvht{
         text-align: left;
         left: 10px;
-        bottom: 80px;
+        bottom: -20px;
     }
     .pam{
         display: none;
@@ -2057,7 +2057,7 @@ body{
         left: 10px;
         width: 350px;
         height: 267px;
-        bottom: 75px;
+        bottom: -25px;
     }
     .avlb{
         font-size: 12px;
@@ -2114,7 +2114,7 @@ body{
     .paymn{
         border: none;
         right: 540px;
-        bottom: 495px;
+        bottom: 395px;
     }
     .airbtn,
     .datbtn,
