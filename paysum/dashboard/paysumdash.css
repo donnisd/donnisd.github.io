@@ -2210,6 +2210,10 @@ body{
     .accsec{
         display: none;
     }
+    .spddat{
+        height: 408.5px;
+        width: 350px;
+    }
     .rptpym{
         bottom: 100px;
     }
