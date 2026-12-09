@@ -2348,5 +2348,14 @@ body{
         height: 196px;
         width: 312px;
     }
+    .rptbtnone,
+    .rptbtntwo,
+    .rptbtnthree{
+        height: 29px;
+        width: 79px;
+    }
+    .rptone{
+        font-size: 9px;
+    }
 
  }
